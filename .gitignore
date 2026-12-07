@@ -1,0 +1,14 @@
+.venv/
+venv/
+pycache/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+!.env.example
+data/raw/
+logs/
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
